@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#14213D;font:18px/1.65 "Source Serif 4",Georgia,serif}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0 0 .5em}h1{font-size:clamp(34px,6vw,60px)}h2{font-size:30px}h3{font-size:22px}
+a{color:#14213D}.wrap{max-width:1160px;margin:0 auto;padding:0 28px}.narrow{max-width:780px}
+.n{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:22px;padding-bottom:22px;border-bottom:1px solid #D9DDE6;max-width:none}
+.brand{font:700 22px "Playfair Display",serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none}
+nav a{margin-left:24px;text-decoration:none;font-weight:600;font-size:16px}nav a:hover,nav a[aria-current]{border-bottom:3px solid #FCA311}
+.hero{display:flex;gap:56px;align-items:center;flex-wrap:wrap;padding-top:64px;padding-bottom:72px}.hero img{max-width:100%;height:auto;box-shadow:0 12px 28px rgba(0,0,0,.28)}.hero>div{flex:1;min-width:300px}
+.kick,.m{color:#5A6378;font-weight:600;margin:0 0 8px;font-size:15px}.lead{max-width:520px;margin:18px 0 26px}
+.b{display:inline-block;background:#FCA311;color:#14213D;padding:13px 26px;text-decoration:none;font-weight:700;margin:0 12px 12px 0;min-height:44px}.b.o{background:#fff;border:2px solid #14213D}
+.band{background:#14213D;color:#fff;padding:30px 0;margin-bottom:64px}.band h2{color:#fff;font-size:28px;margin-bottom:6px}.band p{margin:0}.band a{color:#FCA311}
+section.wrap{margin-bottom:56px}.cards{display:flex;gap:36px;flex-wrap:wrap;margin-bottom:20px}.c{flex:1;min-width:250px;border-top:4px solid #14213D;padding-top:16px}.c a{text-decoration:none}
+.content{padding-top:48px;padding-bottom:64px}.content img{max-width:100%;height:auto}.content table{max-width:100%}.content iframe{max-width:100%}.content a{color:#14213D;text-decoration-color:#FCA311;text-decoration-thickness:2px}
+.al{list-style:none;padding:0;margin:0 0 28px}.al li{padding:6px 0;border-bottom:1px solid #E8EBF2}.al .m{display:inline-block;min-width:170px;margin:0}
+.comments{margin-top:48px;border-top:4px solid #14213D;padding-top:20px}.cm{border-bottom:1px solid #E8EBF2;padding:12px 0}.cm p.m{margin:0}
+.pn{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:48px;padding-top:20px;border-top:1px solid #D9DDE6;font-size:16px}
+footer{background:#14213D;color:#fff;padding:28px 0;font-size:15px}footer a{color:#fff}
